@@ -1,8 +1,8 @@
 # Funniest 3 AM Trading Bot Status Line
 
-[![make.fun](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205.svg)](https://make.fun/c/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
-[![rank](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/rank.svg?repo=mytlyy0745/u-kilnforge-3am-trading-bot-20261215)](https://make.fun/c/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
-[![reward](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/reward.svg?repo=mytlyy0745/u-kilnforge-3am-trading-bot-20261215)](https://make.fun/c/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![make.fun · u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![rank](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/mytlyy0745/u-kilnforge-3am-trading-bot-20261215/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![reward](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/mytlyy0745/u-kilnforge-3am-trading-bot-20261215/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
 
 A one-line status update an AI trading bot sends its human at 3 AM,
 written like a real alert from something half asleep while holding a
